@@ -1,0 +1,90 @@
+{
+    "scenario":  "active",
+    "ready":  true,
+    "port":  3000,
+    "durationSec":  600,
+    "devNodeProcCount":  3,
+    "peakWorkingSetSumBytes":  538357760,
+    "peakWorkingSetSumMB":  513.4,
+    "maxInstantSumBytes":  517419008,
+    "maxInstantSumMB":  493.4,
+    "perPidPeakMB":  "21048=52.7MB, 1800=394.4MB, 1260=66.4MB",
+    "edits":  [
+                  "Hero heading (edit 1)",
+                  "Hero heading (edit 2)",
+                  "Hero heading (edit 3)",
+                  "Hero heading (edit 4)",
+                  "Hero heading (edit 5)"
+              ],
+    "initialGet":  {
+                       "wallMs":  1417,
+                       "serverMs":  512,
+                       "devlog":  "GET / 200 in 512ms (next.js: 97ms, proxy.ts: 196ms, application-code: 219ms)"
+                   },
+    "recompileGets":  [
+                          {
+                              "edit":  1,
+                              "wallMs":  99,
+                              "serverMs":  59,
+                              "devlog":  "GET / 200 in 59ms (next.js: 8ms, proxy.ts: 4ms, application-code: 47ms)"
+                          },
+                          {
+                              "edit":  2,
+                              "wallMs":  96,
+                              "serverMs":  55,
+                              "devlog":  "GET / 200 in 55ms (next.js: 8ms, proxy.ts: 4ms, application-code: 44ms)"
+                          },
+                          {
+                              "edit":  3,
+                              "wallMs":  115,
+                              "serverMs":  57,
+                              "devlog":  "GET / 200 in 57ms (next.js: 7ms, proxy.ts: 4ms, application-code: 45ms)"
+                          },
+                          {
+                              "edit":  4,
+                              "wallMs":  95,
+                              "serverMs":  58,
+                              "devlog":  "GET / 200 in 58ms (next.js: 7ms, proxy.ts: 4ms, application-code: 47ms)"
+                          },
+                          {
+                              "edit":  5,
+                              "wallMs":  96,
+                              "serverMs":  58,
+                              "devlog":  "GET / 200 in 58ms (next.js: 7ms, proxy.ts: 4ms, application-code: 47ms)"
+                          }
+                      ],
+    "steadyGets":  [
+                       {
+                           "edit":  1,
+                           "wallMs":  93,
+                           "serverMs":  49,
+                           "devlog":  "GET / 200 in 49ms (next.js: 5ms, proxy.ts: 3ms, application-code: 41ms)"
+                       },
+                       {
+                           "edit":  2,
+                           "wallMs":  86,
+                           "serverMs":  50,
+                           "devlog":  "GET / 200 in 50ms (next.js: 5ms, proxy.ts: 4ms, application-code: 41ms)"
+                       },
+                       {
+                           "edit":  3,
+                           "wallMs":  94,
+                           "serverMs":  52,
+                           "devlog":  "GET / 200 in 52ms (next.js: 5ms, proxy.ts: 3ms, application-code: 44ms)"
+                       },
+                       {
+                           "edit":  4,
+                           "wallMs":  88,
+                           "serverMs":  50,
+                           "devlog":  "GET / 200 in 50ms (next.js: 5ms, proxy.ts: 3ms, application-code: 43ms)"
+                       },
+                       {
+                           "edit":  5,
+                           "wallMs":  87,
+                           "serverMs":  50,
+                           "devlog":  "GET / 200 in 50ms (next.js: 4ms, proxy.ts: 3ms, application-code: 43ms)"
+                       }
+                   ],
+    "steadyMedianMs":  50,
+    "finishedAt":  "2026-08-18T16:38:17"
+}

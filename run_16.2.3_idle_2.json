@@ -1,0 +1,24 @@
+{
+    "scenario":  "idle",
+    "ready":  true,
+    "port":  3000,
+    "durationSec":  600,
+    "devNodeProcCount":  3,
+    "peakWorkingSetSumBytes":  377638912,
+    "peakWorkingSetSumMB":  360.1,
+    "maxInstantSumBytes":  307752960,
+    "maxInstantSumMB":  293.5,
+    "perPidPeakMB":  "22504=53.1MB, 8460=65.9MB, 8500=241.2MB",
+    "edits":  [
+
+              ],
+    "initialGet":  null,
+    "recompileGets":  [
+
+                      ],
+    "steadyGets":  [
+
+                   ],
+    "steadyMedianMs":  null,
+    "finishedAt":  "2026-08-18T16:59:10"
+}
